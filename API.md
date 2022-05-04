@@ -1,4 +1,4 @@
-**etrobo_python.etrobo.py**
+## etrobo_python.etrobo.py
 ```
 NAME
     etrobo
@@ -91,7 +91,7 @@ CLASSES
      |      list of weak references to the object (if defined)
 ```
 
-**etrobo_python.device.py**
+## etrobo_python.device.py
 ```
 NAME
     device
