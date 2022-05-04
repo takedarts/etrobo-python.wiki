@@ -1,5 +1,5 @@
 基本的な手順は[EV3 with MicroPython](https://www.mdstorm.com/products/Robotics/EV3/With_MicroPython_GettingStarted.html)と同じです。
-ただし、[etrobo_pythonを含むEV3-MicroPythonのイメージファイル](https://github.com/takedarts/etrobo-python/releases/latest/download/ev3micropythonv200etrobosdcardimage.zip)を使用します。
+ただし、etrobo-pythonのミドルウェアを使用する場合は[etrobo_pythonを含むEV3-MicroPythonのイメージファイル](https://github.com/takedarts/etrobo-python/releases/latest/download/ev3micropythonv200etrobosdcardimage.zip)を使用します。
 
 ## etrobo_pythonを含むEV3環境を準備
 MicroPythonが動作する環境をEV3で起動させるためのmicroSDカードを作成します。
