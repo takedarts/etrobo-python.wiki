@@ -1,6 +1,6 @@
 ## MacOSX環境へのインストール
 ### シミュレータのインストール
-[ETロボコン公式のリポジトリ](https://github.com/ETrobocon/etrobo)の[Wiki](https://github.com/ETrobocon/etrobo/wiki)に書いてあるインストール方法に従ってETロボコンの開発環境（etrobo環境）とシミュレータをインストールします。
+[ETロボコン公式のリポジトリ](https://github.com/ETrobocon/etrobo)の[Wiki](https://github.com/ETrobocon/etrobo/wiki)で説明されているインストール方法に従ってETロボコンの開発環境（etrobo環境）とシミュレータをインストールします。
 
 ### pythonのインストール
 pythonがインストールされていない場合はpython（バージョン3.7以上）をインストールします。
