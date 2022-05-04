@@ -23,8 +23,8 @@ MicroPythonが動作する環境をEV3で起動させるためのmicroSDカー�
 Visual Studio Code (VSCode)にEV3と接続してプログラムを転送するための拡張機能をインストールします。
 
 1. VSCodeの左側にある「Extensions」のアイコンをクリックします。
-2. 拡張機能の検索フォームが表示されますので、「EV3」で拡張機能を検索します。
-3. 「LEGO MINDSTORMS EV3 MicroPython」をインストールします。
+1. 拡張機能の検索フォームが表示されますので、「EV3」で拡張機能を検索します。
+1. 「LEGO MINDSTORMS EV3 MicroPython」をインストールします。
 
 **【注意】** VSCodeがローカルで動作していることを確認してください（例えば、Windowsのetrobo環境はリモート（WSL）で動作します）。
 左下のアイコンからVSCodeの動作状況を確認できます。
@@ -33,10 +33,29 @@ Visual Studio Code (VSCode)にEV3と接続してプログラムを転送する�
 ![vscode1](https://user-images.githubusercontent.com/20813261/166799111-51115cd2-bbda-45ca-bbab-a246f7fc5009.png)
 
 ## サンプルプログラムの実行
+プロジェクトフォルダを作成します。
+
+1. 空のフォルダを作成します。
+1. VSCodeの左側にある「Explorer」アイコンをクリックします。
+1. 左側のタブにある「Open Folder」をクリックし、作成したフォルダを選択します。
 
 ![vscode2](https://user-images.githubusercontent.com/20813261/166799637-b87723d2-961d-48ad-8896-79b0fbcf6a32.png)
 
+EV3に接続します。
+
+1. PCとEV3をUSBケーブルで接続します。
+1. VSCodeの左側にある「Explorer」アイコンをクリックします。
+1. 左側のタブに表示される「EV3DEV DEVICE BROWSER」からEV3に接続します（「Click here to connect to a device」と表示されている場合はこのメッセージをクリックします）。
+接続に成功した場合は青色のアイコンが表示され、EV3の情報を取得できるようになります。
+
 ![vscode3](https://user-images.githubusercontent.com/20813261/166799697-37b16d03-477f-41f9-af7d-8e78030a6f50.png)
+
+プログラムを作成し、EV3で実行します。
+
+1. プログラムを作成し、プログラムファイルとして保存します。
+2. VSCodeの左側にある「Run and Debug」をクリックします。
+3. 左側のタブに表示されている「Run and Debug」をクリックするとEV3にプログラムを転送して実行します。
+4. 転送されたプログラムはEV3側に保存されますので、USBケーブルを外してもEV3でプログラムを実行できます。
 
 ![vscode4](https://user-images.githubusercontent.com/20813261/166799731-7fae3edc-d083-448a-9df2-c10f4b8e7369.png)
 
