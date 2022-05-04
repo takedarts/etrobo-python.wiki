@@ -53,10 +53,27 @@ EV3に接続します。
 プログラムを作成し、EV3で実行します。
 
 1. プログラムを作成し、プログラムファイルとして保存します。
-2. VSCodeの左側にある「Run and Debug」をクリックします。
-3. 左側のタブに表示されている「Run and Debug」をクリックするとEV3にプログラムを転送して実行します。
-4. 転送されたプログラムはEV3側に保存されますので、USBケーブルを外してもEV3でプログラムを実行できます。
+1. VSCodeの左側にある「Run and Debug」をクリックします。
+1. 左側のタブに表示されている「Run and Debug」をクリックするとEV3にプログラムを転送して実行します。
+転送されたプログラムはEV3側に保存されますので、EV3のボタン操作で転送したファイルを選択することで、USBケーブルを外してもEV3で転送したプログラムを実行できます。
 
 ![vscode4](https://user-images.githubusercontent.com/20813261/166799731-7fae3edc-d083-448a-9df2-c10f4b8e7369.png)
 
+### サンプルプログラム
+```python
+#!/usr/bin/env pybricks-micropython
+from etrobo_python import ETRobo, Motor
 
+def go_straight(
+    right_motor: Motor,
+    left_motor: Motor,
+) -> None:
+    right_motor.set_power(50)
+    left_motor.set_power(50)
+
+(ETRobo(backend='pybricks')
+ .add_device('right_motor', device_type='motor', port='B')
+ .add_device('left_motor', device_type='motor', port='C')
+ .add_handler(go_straight)
+ .dispatch(course='left', interval=0.01))
+```
