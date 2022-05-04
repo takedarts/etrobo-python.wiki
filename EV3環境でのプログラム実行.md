@@ -75,5 +75,5 @@ def go_straight(
  .add_device('right_motor', device_type='motor', port='B')
  .add_device('left_motor', device_type='motor', port='C')
  .add_handler(go_straight)
- .dispatch(course='left', interval=0.01))
+ .dispatch(interval=0.01))
 ```
