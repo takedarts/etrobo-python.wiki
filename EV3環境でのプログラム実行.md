@@ -20,5 +20,24 @@ MicroPythonが動作する環境をEV3で起動させるためのmicroSDカー�
 このev3dev(Linux)には、MicroPython v1.11、Pybricks v2.0、及び、etrobo_pythonモジュールがインストールされています。
 
 ## 開発エディタ(Visual Studio Code)の準備
+Visual Studio Code (VSCode)にEV3と接続してプログラムを転送するための拡張機能をインストールします。
+
+1. VSCodeの左側にある「Extensions」のアイコンをクリックします。
+2. 拡張機能の検索フォームが表示されますので、「EV3」で拡張機能を検索します。
+3. 「LEGO MINDSTORMS EV3 MicroPython」をインストールします。
+
+**【注意】** VSCodeがローカルで動作していることを確認してください（例えば、Windowsのetrobo環境はリモート（WSL）で動作します）。
+左下のアイコンからVSCodeの動作状況を確認できます。
+左下のアイコンに「WSL」などの接続先の表示がある場合、メニューの「File > Close Remote Connection」を選択してリモートへの接続を解除してください。
+
+![vscode1](https://user-images.githubusercontent.com/20813261/166799111-51115cd2-bbda-45ca-bbab-a246f7fc5009.png)
 
 ## サンプルプログラムの実行
+
+![vscode2](https://user-images.githubusercontent.com/20813261/166799637-b87723d2-961d-48ad-8896-79b0fbcf6a32.png)
+
+![vscode3](https://user-images.githubusercontent.com/20813261/166799697-37b16d03-477f-41f9-af7d-8e78030a6f50.png)
+
+![vscode4](https://user-images.githubusercontent.com/20813261/166799731-7fae3edc-d083-448a-9df2-c10f4b8e7369.png)
+
+
