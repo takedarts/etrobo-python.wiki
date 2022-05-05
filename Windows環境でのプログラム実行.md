@@ -11,6 +11,7 @@ VSCodeの左下にある「Manage」アイコンから「Command Palette」を�
 このとき、VSCodeがetrobo環境（WSL:Ubuntu）に接続していることを確認してください。
 
 以下のコマンドをVSCodeのターミナルから実行するとetrobo環境にpythonをインストールします。
+実行するとパスワードの入力を求められますので**WSL:Ubuntuに設定したパスワード**を入力してください。
 ```
 sudo apt install python3
 ```
