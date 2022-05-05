@@ -4,7 +4,7 @@
 
 ### pythonのインストール
 etrobo環境（WSL）にpythonがインストールされていない場合はpython（バージョン3.7以上）をインストールします。
-また、etrobo環境にpipがインストールされていない場合もpipをインストールします。
+また、pipコマンドがインストールされていない場合はpipをインストールします。
 
 pythonとpipをインストールするにはVisual Studio Code (VSCode)のターミナルを開きます。
 VSCodeの左下にある「Manage」アイコンから「Command Palette」を選択して「Create New Terminal」を実行するか、「Ctrl + Shift + @」キーを押すとVSCodeのターミナルが起動します。
@@ -21,6 +21,11 @@ sudo apt install python3-pip
 ```
 
 ### etrobo_pythonのインストール
+VSCodeのターミナルから以下のコマンドを実行することでetrobo_pythonをインストールします。
+
+```
+pip3 install etrobo_python 
+```
 
 ## サンプルプログラムの実行
 ### シミュレータの起動
