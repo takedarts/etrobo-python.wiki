@@ -31,10 +31,13 @@ pip3 install etrobo_python
 
 ## サンプルプログラムの実行
 ### シミュレータの起動
+etrobo環境でコマンド`sim`を実行するとシミュレータが起動します。
+シミュレータが起動すると以下のような画面が表示されます。
 
 ![simulator](https://user-images.githubusercontent.com/20813261/166888458-20d09ff0-4fac-40ca-a828-f755549fade0.png)
 
 ### プログラムの実行
+etrobo環境でpythonの制御プログラムを作成します。
 
 ```python
 # 両方のモーターを回転させて直進するだけの制御プログラム
@@ -53,3 +56,10 @@ def go_straight(
  .add_handler(go_straight)
  .dispatch(course='left', interval=0.01))
 ```
+
+制御プログラムを保存したファイル名をsample.pyとすると、ターミナルから以下のコマンドを実行することでシミュレーションを開始します。
+```
+python3 sample.py
+```
+
+シミュレーションを停止するためにはプログラム実行中のターミナルでCtrl-Cを押すか、シミュレータを終了させてください。
