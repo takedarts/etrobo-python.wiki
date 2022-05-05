@@ -1,3 +1,46 @@
 ## Windows環境へのインストール
+### シミュレータのインストール
+[ETロボコン公式のリポジトリ](https://github.com/ETrobocon/etrobo)の[Wiki](https://github.com/ETrobocon/etrobo/wiki)で説明されているインストール方法に従ってETロボコンの開発環境（etrobo環境）とシミュレータをインストールします。
+
+### pythonのインストール
+etrobo環境（WSL）にpythonがインストールされていない場合はpython（バージョン3.7以上）をインストールします。
+また、etrobo環境にpipがインストールされていない場合もpipをインストールします。
+
+pythonとpipをインストールするにはVisual Studio Code (VSCode)のターミナルを開きます。
+VSCodeの左下にある「Manage」アイコンから「Command Palette」を選択して「Create New Terminal」を実行するか、「Ctrl + Shift + @」キーを押すとVSCodeのターミナルが起動します。
+このとき、VSCodeがetrobo環境（WSL:Ubuntu）に接続していることを確認してください。
+
+以下のコマンドをVSCodeのターミナルから実行するとetrobo環境にpythonをインストールします。
+```
+sudo apt install python3
+```
+
+また、以下のコマンドをVSCodeのターミナルから実行するとetrobo環境にpipをインストールします。
+```
+sudo apt install python3-pip
+```
+
+### etrobo_pythonのインストール
 
 ## サンプルプログラムの実行
+### シミュレータの起動
+
+### プログラムの実行
+
+```python
+# 両方のモーターを回転させて直進するだけの制御プログラム
+from etrobo_python import ETRobo, Motor
+
+def go_straight(
+    right_motor: Motor,
+    left_motor: Motor,
+) -> None:
+    right_motor.set_power(50)
+    left_motor.set_power(50)
+
+(ETRobo(backend='simulator')
+ .add_device('right_motor', device_type='motor', port='B')
+ .add_device('left_motor', device_type='motor', port='C')
+ .add_handler(go_straight)
+ .dispatch(course='left', interval=0.01))
+```
