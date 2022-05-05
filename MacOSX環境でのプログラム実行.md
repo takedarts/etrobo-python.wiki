@@ -13,7 +13,7 @@ python3 --version
 pythonのインストールに成功するとターミナルからコマンド`python3`を実行できるようになります。
 
 ### etrobo_pythonのインストール
-ターミナルから以下のコマンドを実行することでetrobo_pythonモジュールをインストールします。
+ターミナルから以下のコマンドを実行するとetrobo_pythonをインストールします。
 ```
 pip3 install etrobo_python 
 ```
