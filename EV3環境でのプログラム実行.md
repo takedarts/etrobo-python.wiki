@@ -17,7 +17,7 @@ MicroPythonが動作する環境をEV3で起動させるためのmicroSDカー�
 ![etcher](https://user-images.githubusercontent.com/20813261/166743356-c3af07c1-f993-47f3-8987-0759fb3bc11e.png)
 
 作成したmicroSDカードをEV3のカードスロットに差し込み、EV3の電源を入れるとev3devが起動します。
-このev3dev(Linux)には、MicroPython v1.11、Pybricks v2.0、及び、etrobo_pythonモジュールがインストールされています。
+このev3dev(Linux)には、MicroPython v1.11、Pybricks v2.0、及び、etrobo_pythonがインストールされています。
 
 ## 開発エディタ(Visual Studio Code)の準備
 Visual Studio Code (VSCode)にEV3と接続してプログラムを転送するための拡張機能をインストールします。
