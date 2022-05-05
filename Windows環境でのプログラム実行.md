@@ -10,6 +10,8 @@ pythonとpipをインストールするにはVisual Studio Code (VSCode)のタ�
 VSCodeの左下にある「Manage」アイコンから「Command Palette」を選択して「Create New Terminal」を実行するか、「Ctrl + Shift + @」キーを押すとVSCodeのターミナルが起動します。
 このとき、VSCodeがetrobo環境（WSL:Ubuntu）に接続していることを確認してください。
 
+![vscode](https://user-images.githubusercontent.com/20813261/166888422-32aba0f6-1945-447e-813d-175157952e53.png)
+
 以下のコマンドをVSCodeのターミナルから実行するとetrobo環境にpythonをインストールします。
 実行するとパスワードの入力を求められますので**WSL:Ubuntuに設定したパスワード**を入力してください。
 ```
@@ -29,6 +31,8 @@ pip3 install etrobo_python
 
 ## サンプルプログラムの実行
 ### シミュレータの起動
+
+![simulator](https://user-images.githubusercontent.com/20813261/166888458-20d09ff0-4fac-40ca-a828-f755549fade0.png)
 
 ### プログラムの実行
 
