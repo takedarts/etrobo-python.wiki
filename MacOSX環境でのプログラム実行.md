@@ -12,7 +12,7 @@ python3 --version
 最も簡単なインストール方法は [https://www.python.org/](https://www.python.org/) からダウンロードできるインストールパッケージを使用する方法かと思います（他にも、Homebrewを使ってインストールする方法やpyenv/virtualenvを使ってインストールする方法があります）。
 pythonのインストールに成功するとターミナルからコマンド`python3`を実行できるようになります。
 
-### etrobo_pythonモジュールのインストール
+### etrobo_pythonのインストール
 ターミナルから以下のコマンドを実行することでetrobo_pythonモジュールをインストールします。
 ```
 pip3 install etrobo_python 
