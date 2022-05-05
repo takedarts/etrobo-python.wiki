@@ -15,14 +15,13 @@ VSCodeの左下にある「Manage」アイコンから「Command Palette」を�
 sudo apt install python3
 ```
 
-また、以下のコマンドをVSCodeのターミナルから実行するとetrobo環境にpipをインストールします。
+また、以下のコマンドをターミナルから実行するとetrobo環境にpipをインストールします。
 ```
 sudo apt install python3-pip
 ```
 
 ### etrobo_pythonのインストール
-VSCodeのターミナルから以下のコマンドを実行することでetrobo_pythonをインストールします。
-
+ターミナルから以下のコマンドを実行するとetrobo_pythonをインストールします。
 ```
 pip3 install etrobo_python 
 ```
