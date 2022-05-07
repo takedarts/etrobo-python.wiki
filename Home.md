@@ -1,11 +1,11 @@
 ## インストールとサンプルプログラムの実行
-- [Windows環境でのプログラム実行](/takedarts/etrobo-python/wiki/Windows環境でのプログラム実行)
-- [MacOSX環境でのプログラム実行](/takedarts/etrobo-python/wiki/MacOSX環境でのプログラム実行)
-- [Linux環境でのプログラム実行](/takedarts/etrobo-python/wiki/Linux環境でのプログラム実行) (準備中)
-- [EV3環境でのプログラム実行](/takedarts/etrobo-python/wiki/EV3環境でのプログラム実行) 
+- [Windows環境でのインストール方法とプログラム実行手順](/takedarts/etrobo-python/wiki/install-windows)
+- [MacOSX環境でのインストール方法とプログラム実行手順](/takedarts/etrobo-python/wiki/install-macosx)
+- [Linux環境でのインストール方法とプログラム実行手順](/takedarts/etrobo-python/wiki/install-linux) (準備中)
+- [EV3環境でのプログラム実行手順](/takedarts/etrobo-python/wiki/install-ev3) 
 
 ## プログラムの書き方
-- [チュートリアル](/takedarts/etrobo-python/wiki/チュートリアル)
+- [チュートリアル](/takedarts/etrobo-python/wiki/tutorial)
 
 ## API
 - [APIドキュメント](/takedarts/etrobo-python/wiki/API)
