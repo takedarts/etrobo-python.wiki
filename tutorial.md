@@ -79,11 +79,13 @@ def control(body: Hub, sensor: ColorSensor) -> None:
 
 | デバイス | `device_type`に指定する文字列 | 制御ハンドラに渡されるオブジェクトのクラス |
 |:---|:---|:---|
-| モータ | motor | Motor |
-| カラーセンサ | color_sensor | ColorSensor |
-| タッチセンサ | touch_sensor | TouchSensor |
-| 超音波センサ | sonar_sensor | SonarSensor |
-| ジャイロセンサ | gyro_sensor | GyroSensor |
+| モータ | `'motor'` | `etrobo_python.Motor` |
+| カラーセンサ | `'color_sensor'` | `etrobo_python.ColorSensor` |
+| タッチセンサ | `'touch_sensor'` | `etrobo_python.TouchSensor` |
+| 超音波センサ | `'sonar_sensor'` | `etrobo_python.SonarSensor` |
+| ジャイロセンサ | `'gyro_sensor'` | `etrobo_python.GyroSensor` |
+
+*v0.2より文字列ではなくデバイスクラスを使ってデバイスの種類を指定できるようになりました。*
 
 上記のプログラムを実行すると以下のような結果が出力されます。
 ```
