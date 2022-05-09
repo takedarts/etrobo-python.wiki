@@ -8,4 +8,4 @@
 - [チュートリアル](/takedarts/etrobo-python/wiki/tutorial)
 
 ## API
-- [APIドキュメント](/takedarts/etrobo-python/wiki/API)
+- [APIドキュメント](https://takedarts.github.io/etrobo-python/etrobo_python.html)
