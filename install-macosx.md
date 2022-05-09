@@ -40,8 +40,8 @@ def go_straight(
     left_motor.set_power(50)
 
 (ETRobo(backend='simulator')
- .add_device('right_motor', device_type='motor', port='B')
- .add_device('left_motor', device_type='motor', port='C')
+ .add_device('right_motor', device_type=Motor, port='B')
+ .add_device('left_motor', device_type=Motor, port='C')
  .add_handler(go_straight)
  .dispatch(course='left', interval=0.01))
 ```
