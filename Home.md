@@ -3,7 +3,7 @@
 - [MacOSX環境でのインストール方法とプログラム実行手順](/takedarts/etrobo-python/wiki/install-macosx)
 - [Linux環境でのインストール方法とプログラム実行手順](/takedarts/etrobo-python/wiki/install-linux) (準備中)
 - [EV3環境でのプログラム実行手順](/takedarts/etrobo-python/wiki/install-ev3) 
-- [RasPike環境でのプログラム実行手順](/takedarts/etrobo-python/wiki/install-raspike)（準備中）
+- [RasPike環境でのプログラム実行手順](/takedarts/etrobo-python/wiki/install-raspike)
 
 ## プログラムの書き方
 - [チュートリアル](/takedarts/etrobo-python/wiki/tutorial)
