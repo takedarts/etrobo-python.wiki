@@ -21,7 +21,7 @@ sudo pypy3 -m pip install etrobo_python
 ## サンプルプログラムの実行
 ターミナルから以下のコマンドを実行し、作成したプログラムファイル（以下の例では`sample.py`）を実行します。
 ```
-pypy3 sample.py 
+pypy3 sample.py
 ```
 
 ### サンプルプログラム
