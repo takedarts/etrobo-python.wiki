@@ -9,7 +9,7 @@ MicroPythonが動作する環境をEV3で起動させるためのmicroSDカー�
 1. [etrobo_pythonを含むEV3-MicroPythonのイメージファイル](https://github.com/takedarts/etrobo-python/releases/latest/download/ev3micropythonv200etrobosdcardimage.zip)をPCにダウンロードして展開します。
 balenaEtcherは展開前のzipファイルからのmicroSDカードへの書き込みをサポートしていますが、展開せずに書き込みを行った場合は正常に書き込みが実行されない可能性があります。  
 1. [balenaEtcher](https://www.balena.io/etcher/)をダウンロードし、PCにインストールします。
-1. イメージファイル`ev3-micropython-v2.0.0-etrobo-sd-card-image.img`をbalenaEtcherを使ってイメージファイルをmicroSDカードに書き込みます。
+1. イメージファイル`ev3-micropython-v2.0.0-etrobo-{version}-sd-card-image.img`をbalenaEtcherを使ってイメージファイルをmicroSDカードに書き込みます（`{version}`にはetrobo-pythonのバージョン番号が入ります）。
     1. balenaEtcherを起動すると下図の画面が表示されます。
     2. 「Flash from file」をクリックし、イメージファイルを選択します。
     3. 「Select target」をクリックし、microSDカードのドライブを選択する。
