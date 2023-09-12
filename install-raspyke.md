@@ -14,8 +14,9 @@ RasPike環境とは以下の点が異なります。
 
 ### Prime Hubの制御プログラム`main.py`の変更
 この作業はPCとSPIKEのPrime Hubを接続して行います。
+
 SPIKE制御プログラム`main.py`をRasPyke環境用のSPIKE制御プログラムに変更します。
-[RasPyke環境用の SPIKE制御プログラム](https://github.com/takedarts/etrobo-python/blob/current/tools/raspyke_main.py)をダウンロードし、[Mu Editor](https://codewith.mu/)を利用してRasPyke用のSPIKE制御プログラムを`main.py`としてSPIKEのPrime Hubに書き込んでください。
+[RasPyke環境用のSPIKE制御プログラム](https://github.com/takedarts/etrobo-python/blob/main/tools/raspyke_main.py)をダウンロードし、[Mu Editor](https://codewith.mu/)を利用してRasPyke用のSPIKE制御プログラムを`main.py`としてSPIKEのPrime Hubに書き込んでください。
 RasPyke用のSPIKE制御プログラムの書き込みが成功し、Prime Hubを再起動すると、正面の5x5のLEDに小さい四角形が表示されます。
 
 ### PyPyのインストール（Raspberry PI）
