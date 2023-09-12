@@ -6,7 +6,7 @@ RasPike環境とは以下の点が異なります。
 - 長時間実行可能なPrime Hubの制御プログラム
 - Beep音の再生とLEDの色の変更をサポート
 
-環境構築の方法は[RasPike環境の構築](https://github.com/takedarts/etrobo-python/wiki/install-raspike)と同様ですが、SPIKEのPrime Hubにインストールする制御プログラム`main.py`だけが異なります。
+環境構築の方法は[RasPike環境の構築](https://github.com/takedarts/etrobo-python/wiki/install-raspike)と同様ですが、SPIKEのPrime Hubにインストールする制御プログラム`main.py`が異なります。
 
 ### RasPikeの実行環境の準備
 [RasPikeのリポジトリ](https://github.com/ETrobocon/RasPike)で説明されている手順に従ってRasPikeの実行環境を準備します。
