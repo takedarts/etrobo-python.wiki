@@ -1,4 +1,4 @@
-## RasPike環境へのインストール
+## RasPike環境の構築
 
 ### RasPikeの実行環境の準備
 [RasPikeのリポジトリ](https://github.com/ETrobocon/RasPike)で説明されている手順に従ってRasPikeの実行環境を準備します。
