@@ -4,7 +4,7 @@
 [RasPikeのリポジトリ](https://github.com/ETrobocon/RasPike)で説明されている手順に従ってRasPikeの実行環境を準備します。
 サンプルプログラムの動作確認まで行い、正しく接続・動作していることを確認してください。
 
-### PyPyのインストール
+### PyPyのインストール（Raspberry PI）
 通常のpython（CPython）よりも高速で動作するPyPyをインストールします。
 PyPyには、いくつかのライブラリが使えないというデメリットがありますが、ループなどの標準的な動作がCPythonよりも高速になるというメリットがあります。
 PyPyをRasPike環境にインストールするためには、Raspberry PIのターミナルから以下のコマンドを実行します。
@@ -12,13 +12,13 @@ PyPyをRasPike環境にインストールするためには、Raspberry PIのタ
 sudo apt-get install pypy3
 ```
 
-### etrobo_pythonのインストール
+### etrobo_pythonのインストール（Raspberry PI）
 PyPyの実行環境に対してetrobo-pythonをインストールするため、ターミナルから以下のコマンドを実行します。
 ```
 sudo pypy3 -m pip install etrobo_python
 ```
 
-## サンプルプログラムの実行
+## サンプルプログラムの実行（Raspberry PI）
 etrobo-pythonを使ったプログラムを作成し、PyPyを使ってこのプログラムを実行します。
 例えば、`sample.py`というプログラムファイルを作成した場合、ターミナルから以下のコマンドを実行することで`sample.py`に記述されたプログラムを実行します。
 ```
