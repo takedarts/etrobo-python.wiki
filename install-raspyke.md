@@ -22,7 +22,7 @@ SPIKE制御プログラム`main.py`をRasPyke環境用のSPIKE制御プログラ
 ### PyPyのインストール（Raspberry PI）
 通常のpython（CPython）よりも高速で動作するPyPyをインストールします。
 PyPyには、いくつかのライブラリが使えないというデメリットがありますが、ループなどの標準的な動作がCPythonよりも高速になるというメリットがあります。
-PyPyをRasPike環境にインストールするためには、Raspberry PIのターミナルから以下のコマンドを実行します。
+PyPyをRasPyke環境にインストールするためには、Raspberry PIのターミナルから以下のコマンドを実行します。
 ```
 sudo apt-get install pypy3
 ```
