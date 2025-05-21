@@ -5,7 +5,7 @@
 - [EV3環境でのプログラム実行手順](/takedarts/etrobo-python/wiki/install-ev3) 
 - [RasPike環境でのプログラム実行手順](/takedarts/etrobo-python/wiki/install-raspike)
 - [RasPyke環境でのプログラム実行手順](/takedarts/etrobo-python/wiki/install-raspyke)
-- [RasPike-ART環境でのプログラム実行手順](/takedarts/etrobo-python/wiki/install-raspike-art)
+- [RasPike-ART環境でのプログラム実行手順](/takedarts/etrobo-python/wiki/install-raspike‐art)
 
 ## プログラムの書き方
 - [チュートリアル](/takedarts/etrobo-python/wiki/tutorial)
