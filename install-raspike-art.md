@@ -9,7 +9,21 @@
 PyPyには、いくつかのライブラリが使えないというデメリットがありますが、ループなどの標準的な動作がCPythonよりも高速になるというメリットがあります。
 PyPyをRasPike環境にインストールするためには、Raspberry PIのターミナルから以下のコマンドを実行します。
 ```
-sudo apt-get install pypy3
+sudo apt-get install pypy3 pypy3-dev
+```
+
+### pypy3の仮想環境の作成（Raspberry PI）
+```
+pypy3 -m venv ~/RaspikePyPy3
+source ~/RaspikePyPy3/bin/activate
+```
+
+### libraspike-art-pythonのインストール（Raspberry PI）
+RasPike-ARTで動作するpythonライブラリをインストールします。  
+https://github.com/wataniguchi/libraspike-art-python
+
+```
+pip install libraspike-art-python
 ```
 
 ### etrobo_pythonのインストール（Raspberry PI）
