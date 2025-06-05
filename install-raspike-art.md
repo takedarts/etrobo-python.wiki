@@ -23,7 +23,7 @@ RasPike-ARTで動作するpythonライブラリをインストールします。
 https://github.com/wataniguchi/libraspike-art-python
 
 ```
-pip install libraspike-art-python
+sudo pypy3 -m pip install libraspike-art-python
 ```
 
 ### etrobo_pythonのインストール（Raspberry PI）
