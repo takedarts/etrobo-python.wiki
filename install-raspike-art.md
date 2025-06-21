@@ -45,7 +45,6 @@ pypy3 sample.py
 from etrobo_python import ETRobo, Motor
 
 def go_straight(
-    hub: Hub, 
     right_motor: Motor,
     left_motor: Motor,
 ) -> None:
@@ -53,7 +52,6 @@ def go_straight(
     left_motor.set_power(50)
 
 (ETRobo(backend='raspike_art')
- .add_hub('hub')
  .add_device('right_motor', device_type=Motor, port='A')
  .add_device('left_motor', device_type=Motor, port='B')
  .add_handler(go_straight)
