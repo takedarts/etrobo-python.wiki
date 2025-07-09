@@ -61,4 +61,4 @@ source ~/RaspikePyPy3/bin/activate
 ```
 
 `etrobo_python`モジュール、及び、`libraspike-art-python`モジュールはPyPy3環境にもインストール可能です。
-ただし、numpyやopencv-pythonなどのいくつかのモジュールはPyPy3環境では動作しないかもしれません。
+ただし、`numpy`や`opencv-python`などのいくつかのモジュールはPyPy3環境では動作しないかもしれません。
