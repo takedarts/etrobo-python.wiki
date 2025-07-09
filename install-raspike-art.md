@@ -60,5 +60,5 @@ python3 -m venv ~/RaspikePyPy3
 source ~/RaspikePyPy3/bin/activate
 ```
 
-`etrobo_python`モジュール、及び、`libraspike-art-python`モジュールはPyPy3環境でも実行可能です。
+`etrobo_python`モジュール、及び、`libraspike-art-python`モジュールはPyPy3環境にもインストール可能です。
 ただし、numpyやopencv-pythonなどのいくつかのモジュールはPyPy3環境では動作しないかもしれません。
