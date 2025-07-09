@@ -50,7 +50,7 @@ def go_straight(
  .dispatch(interval=0.01))
 ```
 
-### PyPy3を使う場合（Raspberry PI）
+## PyPy3を使う場合（Raspberry PI）
 通常のpython（CPython）よりも高速で動作するPyPyをインストールします。
 PyPyには、いくつかのライブラリが使えないというデメリットがありますが、ループなどの標準的な動作がCPythonよりも高速になるというメリットがあります。
 PyPyの実行環境を作成するためには、以下のコマンドを実行してPyPy3の仮想環境を作成します。
@@ -59,3 +59,6 @@ sudo apt-get install pypy3 pypy3-dev
 python3 -m venv ~/RaspikePyPy3
 source ~/RaspikePyPy3/bin/activate
 ```
+
+`etrobo_python`モジュール、及び、`libraspike-art-python`モジュールはPyPy3環境でも実行可能です。
+ただし、numpyやopencv-pythonなどのいくつかのモジュールはPyPy3環境では動作しないかもしれません。
